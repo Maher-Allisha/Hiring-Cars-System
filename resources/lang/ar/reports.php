@@ -1,0 +1,100 @@
+<?php
+
+return [
+    'report_title'=>'تقارير المركبات',
+    'vehicle_type_branch_report'=>'نوع المركبات حسب الفرغ',
+    'company_vehicles_summary'=>'ملخص مركبات الشركة',
+    'vehicles_rent_details'=>'تفاصيل تأجير المركبات',
+    'daily_vehicle_movement'=>'حركة المركبات اليومي',
+    'car_status'=>'اختر حالة المركبة',
+
+    // account titles
+    'vehicle_revenue_expenses'=>'تقرير إيرادات و مصروفات المركبات',
+    'contract_report'=>'تقرير العقود',
+    'daily_movement_report'=>'تقرير الحركة اليومي',
+
+    'start_date' => 'تاريخ البداية',
+    'expired_date' => 'تاريخ النهاية',
+    'vehicle_status' => 'حالة المركبة ',
+
+    'status_available' => 'متوفر',
+    'status_rented' => 'مؤجر',
+    'status_maintenance_service' => 'في الصيانة',
+    'status_accident' => 'حادث',
+    'status_not_active' => 'غير نشط',
+    'status_stolen' => 'مسروق',
+
+    'select_start_rent_date' => 'اختر تاريخ بدء الإيجار',
+    'select_expired_rent_date' => 'اختر تاريخ انتهاء الإيجار',
+    'status' => 'اختر حالة المركبة ',
+    'report' => 'تقرير',
+    'button' => 'طلب تقرير',
+    'vehicle_number' => 'رقم المركبة',
+    'enter_vehicle_number' => 'أدخل رقم المركبة',
+
+    'vehicle_status_report' => 'تقارير حالة المركبات',
+    'branch_name'=>'اسم الفرع',
+    'user_name'=>'اسم العميل',
+    'total_cars'=>'اجمالي السيارات',
+    'available_cars'=>'المتوفرة',
+    'rent_cars'=>'المؤجرة',
+    'maintenance_service_cars'=>'صيانة',
+    'accident_cars'=>'حادث',
+    'not_active_cars'=>'غير فعالة',
+    'stolen_cars'=>'مسروقة',
+    'select'=>'اختر رقم لوحة المركبة',
+    'select_type_car'=>'اختر نوع المركبة',
+    'select_branch'=>'اختر الفرع',
+
+    'number'=>'الرقم',
+    'operation'=>'العملية',
+    'receipt_id'=>'رقم السند',
+    'car_number'=>'رقم المركبة',
+    'contract_number'=>'رقم العقد',
+    'contract_status'=>'حالة العقد',
+    'agent_name'=>'اسم العميل',
+    'phone_number'=>'رقم الهاتف',
+    'rent_day_number'=>'عدد أيام التأجير',
+    'rent_daily'=>'قيمة الايجار اليومي',
+    'additional_hourly_rate'=>'تكلفةالوقت الاضافي',
+    'price_before_tax'=>'السعر قبل الضريبة',
+    'the_tax'=>'الضريبة',
+    'price_after_tax'=>'السعر بعد الضريبة',
+    'traffic_violations'=>'المخالفات',
+    'fines'=>'الغرامات',
+    'amount_paid_for_now'=>'المبلغ المدفوع',
+    'amount_last'=>'المبلغ المتبقي',
+
+    'user_identity_number'=>'رقم الهوية',
+    'start_rent_date'=>'تاريخ بداية الايجار',
+    'expired_rent_date'=>'تاريخ نهاية الايجار',
+    'status_car'=>'حالة المركبة',
+    'control'=>'التحكم',
+    'no_data'=>'لا يوجد بيانات لعرضهم',
+    'no_contract'=>'تم التاجير و لا يوجد عقد',
+
+
+    'vehicle_type_required' => 'نوع المركبة مطلوب.',
+    'vehicle_type_invalid' => 'نوع المركبة المحدد غير صالح.',
+    'branch_required' => 'يرجى اختيار فرع واحد على الأقل.',
+    'branch_must_be_array' => 'يجب أن تكون الفروع المحددة عبارة عن مصفوفة.',
+    'branch_invalid' => 'فرع أو أكثر من الفروع المحددة غير صالح.',
+
+    'manufacturer_company'=>'الشركة المصنعة',
+    'payment_type'=>'نوع الدفع',
+    'advanced_amount'=>'المقبوضات',
+    'payment_date'=>'تاريخ الدفع',
+    'model'=>'موديل المركبة',
+    'type_car'=>'نوع المركبة',
+    'company'=>' '.'للشركة',
+    'vehicle'=>' '.'مركبة',
+
+    // Company Vehicles Summary report
+    'select_vehicle_status'=>'اختر حالة المركبة',
+    'manufacturing_year'=>'سنة الصنع',
+    'plate_number'=>'رقم اللوحة',
+    'optional_payment_way'=>'طريقة الدفع',
+    'all'=>'الكل',
+
+
+];

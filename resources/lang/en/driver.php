@@ -1,0 +1,136 @@
+<?php
+
+return [
+
+    'driver_details' => 'Driver Details',
+    'identity_category' => 'Identity Category',
+    'identity_class' => 'Identity Class',
+    'identity_type' => 'Identity Type',
+    'address_details' => 'Address Details',
+
+    'add_driver' => 'Add Driver',
+    'data' => 'Data',
+    'identity_number' => 'Identity Number',
+    'identity_copy' => 'Identity Copy',
+    'identity_expired_date' => 'Identity Expiry Date',
+    'place_issueID' => 'Place of Issue',
+    'license_number' => 'License Number',
+    'license_expired_date' => 'License Expiry Date',
+    'select_category' => 'Select Category',
+    'select_identity_class' => 'Select Identity Class',
+    'select_identity_type' => 'Select Identity Type',
+    'name' => 'Name',
+    'phone_number' => 'Phone Number',
+    'employer' => 'Employer',
+    'nationality' => 'Nationality',
+    'city_of_residence' => 'City of Residence',
+    'birth_date' => 'Date of Birth',
+    'home_phone' => 'Home Phone',
+    'work_phone' => 'Work Phone',
+    'email' => 'Email',
+    'identity_photo' => 'Identity Photo',
+    'identity_photo' => 'Identity Photo',
+    'address_data' => 'Address Data',
+    'building_number' => 'Building Number',
+    'street_name' => 'Street Name',
+    'neighborhood' => 'Neighborhood',
+    'city' => 'City',
+    'country' => 'Country',
+    'postal_code' => 'Postal Code',
+    'additional_address' => 'Additional Address',
+    'password' => 'Password',
+    'no_image' => 'No image',
+    'current_image' => 'Current image',
+
+    'driver_table' => 'Drivers Table',
+    'driver_number' => 'Driver Number',
+
+    'added_date' => 'Date Added',
+    'actions' => 'Actions',
+    'no_drivers' => 'No drivers to display currently.',
+    'show' => 'Show',
+    'print' => 'Print',
+
+    'confirm_delete_confirm' => 'Yes, delete it!',
+    'cancel' => 'Cancel',
+    'show_driver' => 'Show Driver',
+
+    'edit_driver' => 'Edit Driver',
+    'choose_category' => 'Choose Category:',
+    'choose_identity_class' => 'Choose Identity Class:',
+    'choose_identity_type' => 'Choose Identity Type:',
+    'current_identity_photo' => 'Current Identity Photo',
+    'no_photo_available' => 'No Photo Available',
+    'delete_photo' => 'Delete',
+    'confirm_delete_image' => 'Are you sure you want to delete this image?',
+    'error_deleting_image' => 'An error occurred while deleting the image.',
+
+    'edit_model' => 'Edit Model ',
+    'models_table' => 'Model Table',
+    'no_models' => 'No models available to display right now.',
+    'number' => 'Number',
+    'control' => 'Control',
+    'edit' => 'Edit',
+    'delete' => 'Delete',
+    'confirm_delete_title' => 'Are you sure?',
+    'confirm_delete_text' => 'You will not be able to revert this!',
+    'confirm_delete_button' => 'Yes, delete it!',
+    'cancel_button' => 'Cancel',
+    'update-model' => 'Update Model',
+
+    'model_table' => 'Model Table',
+    'confirm_delete_button_text' => 'Yes, delete it!',
+    'cancel_button_text' => 'Cancel',
+    'import_excel_file' => 'Import excel file',
+    'export_excel' => 'Export as Excel file',
+    'column_names_order' => 'Click to see the names and order of the columns to import the file.',
+
+
+
+    // for controller
+    'add_message'=>'Driver was added successfully',
+    'update_message'=>'Driver was updated successfully',
+    'delete_message'=>'Driver was deleted successfully',
+    'driver' => 'Driver',
+    // for print
+    'print_driver_info' => 'Print Driver Information',
+    'address_info' => 'Address Information',
+
+    // for driver request
+
+
+    'identity_id_required' => 'This field is required, please enter the information.',
+    'identity_class_id_required' => 'This field is required, please enter the information.',
+    'identity_type_id_required' => 'This field is required, please enter the information.',
+    'identity_number_required' => 'This field is required, please enter the information.',
+    'identity_copy_required' => 'This field is required, please enter the information.',
+    'identity_expired_date_required' => 'This field is required, please enter the information.',
+    'place_issueID_required' => 'This field is required, please enter the information.',
+    'license_number_required' => 'This field is required, please enter the information.',
+    'license_expired_date_required' => 'This field is required, please enter the information.',
+    'name_required' => 'This field is required, please enter the information.',
+    'employer_required' => 'This field is required, please enter the information.',
+    'nationality_required' => 'This field is required, please enter the information.',
+    'city_of_residence_required' => 'This field is required, please enter the information.',
+    'birth_date_required' => 'This field is required, please enter the information.',
+    'building_number_required' => 'This field is required, please enter the information.',
+    'street_name_required' => 'This field is required, please enter the information.',
+    'neighborhood_required' => 'This field is required, please enter the information.',
+    'city_required' => 'This field is required, please enter the information.',
+    'country_required' => 'This field is required, please enter the information.',
+    'postal_code_required' => 'This field is required, please enter the information.',
+    'additional_address_required' => 'This field is required, please enter the information.',
+
+    'phone_number_required' => 'This field is required, please enter the information.',
+    'phone_number_unique' => 'This field should be unique',
+
+    'home_phone_required' => 'This field is required, please enter the information.',
+    'home_phone_unique' => 'This field is unique, please a unique home phone.',
+
+    'work_phone_required' => 'This field is required, please enter the information.',
+    'work_phone_unique' => 'This field is unique, please a unique work phone.',
+
+    'email_required' => 'This field is required, please enter the information.',
+    'email_unique' => 'This field should be unique.',
+
+];

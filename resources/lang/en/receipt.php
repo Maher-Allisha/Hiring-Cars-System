@@ -1,0 +1,91 @@
+<?php
+
+return [
+    // Table (index) blade
+    'table_receipt' => 'Receipt Documents Table',
+    'number' => 'Number',
+    'document_type' => 'Document Type',
+    'employee_name' => 'Employee Name',
+    'customer_name' => 'Customer Name',
+    'contract_id' => 'Contract Id',
+    'created_at' => 'Created At',
+    'actions' => 'Actions',
+    'no_data' => 'No data available to display now',
+    'edit' => 'Edit',
+    'show' => 'Show',
+    'delete' => 'Delete',
+    'yes_delete' => 'Yes Delete',
+    'cannot_undo' => 'You will not be able to revert this!',
+    'confirm_delete' => 'Are you sure?',
+    'confirm_delete_text' => 'You will not be able to undo this!',
+    'delete_confirm_button' => 'Yes, delete it!',
+    'delete_cancel_button' => 'Cancel',
+    'delete_success' => 'The item was deleted successfully!',
+    'creation_date' => 'Creation date',
+
+    // Show blade
+    'show_receipt' => 'Show Receipt Document',
+    'communication_type_show' => 'Communication Type',
+    'communication_date_show' => 'Communication Date',
+    'payment_date_show' => 'Payment Date',
+    'customer_response_show' => 'Customer Response',
+    'paid_show' => 'Paid',
+    'payment_amount_show' => 'Payment Amount',
+
+    'details' => 'Receipt Document Details',
+    'date' => 'Date',
+    'amount' => 'Amount',
+    'payment_type' => 'Payment Type',
+    'transfer_date' => 'Transfer Date',
+    'notes' => 'Notes',
+    'pay_now_or_later' => 'Pay Now or Later',
+    'pay_now' => 'Pay Now',
+    'pay_later' => 'Pay Later',
+    'back_to_list' => 'Back to List',
+    'receipt_details' => 'Receipt Details',
+
+    // Add blade
+    'add_receipt' => 'Add Receipt Document',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'add_title' => 'Add New Receipt Document',
+    'receipt_type' => 'Document Type',
+    'select_employee' => 'Select Employee',
+    'select_customer' => 'Select Customer',
+    'amount_label' => 'Amount',
+    'select_payment_type' => 'Select Payment Type',
+    'notes_placeholder' => 'Add your notes here',
+
+    // Edit blade
+    'edit_receipt' => 'Edit Receipt Document',
+    'update' => 'Update',
+    'edit_title' => 'Edit Receipt Document',
+    'update_success' => 'Receipt Document updated successfully',
+
+    // For controller
+    'add_message' => 'Receipt Document added successfully',
+    'update_message' => 'Receipt Document updated successfully',
+    'show_message' => 'No receipt documents to show now',
+    'delete_message' => 'Receipt Document deleted successfully',
+    'receipt' => 'Receipt Document',
+
+    // for request
+    'date_required' => 'This field is required.',
+    'type_of_document_required' => 'This field is required.',
+    'employee_name_required' => 'This field is required.',
+    'user_id_required' => 'This field is required.',
+    'amount_required' => 'This field is required.',
+    'payment_type_required' => 'This field is required.',
+    'transfer_date_required' => 'This field is required.',
+    'notes_required' => 'This field is required.',
+    'pay_now_or_later_required' => 'This field is required.',
+
+//    'employee_name' => 'This field is required.',
+    'communication_type' => 'This field is required.',
+    'communication_date' => 'This field is required.',
+    'payment_date' => 'This field is required.',
+    'customer_response' => 'This field is required.',
+    'paid' => 'This field is required.',
+    'payment_amount' => 'This field is required.',
+//    'payment_type' => 'This field is required.',
+];

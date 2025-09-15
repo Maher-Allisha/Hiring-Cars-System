@@ -1,0 +1,50 @@
+<div>
+    <h6>
+    <p>'car_model_id'
+        'car_type_id'
+        'manufacturer_company_id'
+        'transmission_id'
+        'insurance_type_id'
+        'identity_id'
+        'identity_class_id'
+        'identity_type_id'
+        'discount_list_id'
+        'plate_number'</p>
+
+    <p>'vehicle_chassis_number'
+        'car_serial_number'
+        'the_date_of_purchase'
+        'purchase_amount'
+        'color'
+        'manufacturing_year'
+        'counter_number'
+        'branch'
+        'plate_type'
+        'fuel_type'</p>
+
+    <p>'oil_type'
+        'owner_code'
+        'rent_daily'
+        'rent_weekly'
+        'rent_monthly'
+        'minimum_rent'
+        'price_before_tax'
+        'price_after_tax'
+        'additional_price_per_kilometer'
+        'daily_limit_for_km'
+        'extra_hours'</p>
+
+    <p>
+        'additional_hourly_rate'
+        'full_fuel_tank'
+        'insurance_company'
+        'policy_number'
+        'expiry_date'
+        'the_form_ends'
+        'endurance_fees'
+        'operating_card_number'
+        'release_date_of_operating_card'
+        'expiry_date_of_operating_card'
+    </p>
+</h6>
+</div>
